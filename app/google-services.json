@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "222906012815",
+    "project_id": "datvetaumobileapp-201b8",
+    "storage_bucket": "datvetaumobileapp-201b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:222906012815:android:eb22b18cd0a2481a000cfa",
+        "android_client_info": {
+          "package_name": "com.tvc.datvetaumobileapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC_lWwMDTCPWYsPKjm1WGjXBDRuzhta4gI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

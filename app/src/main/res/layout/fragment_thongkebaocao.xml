@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Thống kê doanh thu từng chuyến tàu"
+        android:textAlignment="center"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp"/>
+
+    <AutoCompleteTextView
+        android:id="@+id/atTenChuyenTau_ThongKe"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:background="@drawable/bg_edit_text"
+        android:hint="Nhập tên chuyến tàu"
+        android:textAlignment="center"
+        app:layout_constraintTop_toBottomOf="@id/textView3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="16dp"/>
+
+    <TextView
+        android:id="@+id/textView30"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tháng:"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/atTenChuyenTau_ThongKe"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="16dp"/>
+
+    <Spinner
+        android:id="@+id/spinner_month_ThongKe"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/atTenChuyenTau_ThongKe"
+        app:layout_constraintStart_toEndOf="@id/textView30"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"/>
+
+    <TextView
+        android:id="@+id/textView43"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Năm:"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@id/spinner_month_ThongKe"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="16dp"/>
+
+    <Spinner
+        android:id="@+id/spinner_year_ThongKe"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/spinner_month_ThongKe"
+        app:layout_constraintStart_toEndOf="@id/textView43"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout6"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_edit_text"
+        android:layout_margin="16dp"
+        app:layout_constraintTop_toBottomOf="@id/spinner_year_ThongKe"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/textView45"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Số lượng vé đặt trong tháng"
+            android:textSize="18sp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_margin="16dp"/>
+
+        <EditText
+            android:id="@+id/etSoLuongVe_ThongKe"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_reset_password"
+            android:focusable="false"
+            android:hint="Số lượng vé"
+            android:textAlignment="center"
+            app:layout_constraintTop_toBottomOf="@id/textView45"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_margin="16dp"/>
+
+        <TextView
+            android:id="@+id/textView47"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tổng doanh thu trong tháng"
+            android:textSize="18sp"
+            app:layout_constraintTop_toBottomOf="@id/etSoLuongVe_ThongKe"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_margin="16dp"/>
+
+        <EditText
+            android:id="@+id/etTongDoanhThu_ThongKe"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_reset_password"
+            android:focusable="false"
+            android:hint="Tổng doanh thu"
+            android:textAlignment="center"
+            app:layout_constraintTop_toBottomOf="@id/textView47"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_margin="16dp"/>
+
+        <TextView
+            android:id="@+id/textView48"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tỷ lệ trên tổng lượt đặt"
+            android:textSize="18sp"
+            app:layout_constraintTop_toBottomOf="@id/etTongDoanhThu_ThongKe"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_margin="16dp"/>
+
+        <EditText
+            android:id="@+id/etTyLe_ThongKe"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_reset_password"
+            android:focusable="false"
+            android:hint="Tỷ lệ"
+            android:textAlignment="center"
+            app:layout_constraintTop_toBottomOf="@id/textView48"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_margin="16dp"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <Button
+        android:id="@+id/btnThongKe"
+        android:layout_width="0dp"
+        android:layout_height="60dp"
+        android:text="Thống kê"
+        android:textSize="20sp"
+        app:layout_constraintTop_toBottomOf="@id/constraintLayout6"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_margin="16dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
